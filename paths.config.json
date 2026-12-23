@@ -2,7 +2,7 @@
   "config": {
     "excludeMergePMTiles": false,
     "excludePublicRepo": false,
-    "excludeGitHubReleases": true,
+    "excludeGitHubReleases": false,
     "excludeCatalogJson": false,
     "excludeViewerData": false,
     "excludeGitManagement": false
@@ -10,6 +10,18 @@
   "history": [
     {
       "timestamp": "2026-12-14T04:37:44.259+09:00",
+      "bytes": 336925428
+    },
+    {
+      "timestamp": "2026-12-23T23:02:14.259+09:00",
+      "bytes": 336925428
+    },
+    {
+      "timestamp": "2026-12-23T23:18:11.736+09:00",
+      "bytes": 336925428
+    },
+    {
+      "timestamp": "2026-12-23T23:43:02.115+09:00",
       "bytes": 336925428
     }
   ],
